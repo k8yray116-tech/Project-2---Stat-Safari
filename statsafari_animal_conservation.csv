@@ -1,0 +1,151 @@
+species_id,taxa_group,habitat_type,region,iucn_status,estimated_population,human_threat_index,population_trend_5yr,avg_body_mass_kg,home_range_km2,habitat_quality_index,distance_to_protected_area_km
+SP0001,Bird,Forest,Africa,Least Concern,9963.0,Low,Increasing,1.21,5.11,82.5,49.0
+SP0002,Fish,Forest,Africa,Least Concern,249843.0,Medium,Decreasing,0.65,56.26,61.9,29.2
+SP0003,Amphibian,Freshwater,Africa,Near Threatened,497.0,Low,Increasing,0.16,2.36,65.5,69.8
+SP0004,Reptile,Wetland,Africa,Least Concern,6258.0,High,Decreasing,3.39,4.3,100.0,38.5
+SP0005,Mammal,Grassland,Asia,Least Concern,19012.0,Medium,Increasing,152.13,135.28,61.0,6.7
+SP0006,Mammal,Desert,Oceania,Endangered,40.0,Medium,Decreasing,40.9,62.14,68.0,31.3
+SP0007,Mammal,Marine,South America,Critically Endangered,9.0,High,Decreasing,108.74,179.94,60.9,21.8
+SP0008,Fish,Grassland,Europe,Least Concern,82640.0,Low,Stable,2.59,4.78,75.6,53.8
+SP0009,Reptile,Wetland,Europe,Least Concern,6199.0,Low,Increasing,0.34,24.38,77.0,26.7
+SP0010,Amphibian,Marine,Oceania,Vulnerable,295.0,Low,Stable,0.16,1.49,66.3,127.4
+SP0011,Mammal,Freshwater,Oceania,Least Concern,16022.0,Low,Stable,66.23,52.39,47.3,35.4
+SP0012,Fish,Freshwater,Europe,Least Concern,6475.0,Low,Decreasing,1.14,5.95,52.2,39.9
+SP0013,Fish,Forest,Europe,Least Concern,3653.0,Low,Stable,4.12,47.52,57.8,13.2
+SP0014,Mammal,Wetland,Asia,Least Concern,17024.0,Medium,Stable,72.89,100.48,74.3,16.7
+SP0015,Mammal,Desert,North America,Endangered,229.0,Medium,Increasing,47.64,389.66,63.9,13.0
+SP0016,Mammal,Marine,South America,Least Concern,19228.0,Low,Stable,140.83,196.95,51.7,43.1
+SP0017,Bird,Grassland,Africa,Vulnerable,324.0,Medium,Decreasing,0.77,55.66,51.5,55.5
+SP0018,Reptile,Wetland,North America,Near Threatened,2153.0,Low,Increasing,0.73,2.59,41.9,12.1
+SP0019,Bird,Wetland,Oceania,Least Concern,10587.0,Low,Decreasing,0.78,13.39,72.5,47.6
+SP0020,Bird,Freshwater,Europe,Near Threatened,5797.0,Medium,Stable,3.52,27.66,72.9,23.7
+SP0021,Reptile,Forest,North America,Least Concern,8477.0,Low,Stable,3.92,13.16,58.8,42.0
+SP0022,Mammal,Forest,South America,Vulnerable,,Low,Stable,179.55,227.16,92.1,27.3
+SP0023,Bird,Marine,Oceania,Least Concern,3218.0,Low,Stable,1.49,13.0,69.9,40.1
+SP0024,Bird,Freshwater,Africa,Least Concern,14344.0,Low,Stable,0.96,24.86,48.1,43.2
+SP0025,Bird,Wetland,Africa,Vulnerable,776.0,High,Stable,2.84,94.02,89.1,8.8
+SP0026,Fish,Desert,South America,Least Concern,16543.0,Low,Increasing,0.24,41.8,76.8,117.9
+SP0027,Mammal,Freshwater,South America,Least Concern,10040.0,Medium,Decreasing,13.16,7.14,64.6,33.5
+SP0028,Reptile,Marine,Europe,Least Concern,20183.0,High,Decreasing,6.27,18.01,86.6,24.8
+SP0029,Reptile,Marine,Africa,Least Concern,15797.0,Low,Stable,1.65,1.88,58.5,63.1
+SP0030,Mammal,Freshwater,Oceania,Endangered,94.0,High,Stable,27.94,44.15,65.2,44.7
+SP0031,Reptile,Marine,North America,Least Concern,44084.0,Low,Stable,4.33,72.63,71.8,42.4
+SP0032,Mammal,Freshwater,Oceania,Near Threatened,846.0,Medium,Stable,47.34,74.77,60.5,50.6
+SP0033,Mammal,Grassland,Asia,Near Threatened,243.0,Low,Increasing,74.44,210.21,32.4,74.0
+SP0034,Fish,Freshwater,Asia,Vulnerable,218.0,High,Stable,0.71,65.24,62.8,12.6
+SP0035,Fish,Freshwater,South America,Least Concern,,Low,Stable,6.13,16.86,63.7,13.2
+SP0036,Fish,Marine,Europe,Least Concern,28248.0,Low,Stable,2.3,20.97,54.8,30.9
+SP0037,Bird,Marine,Asia,Critically Endangered,6.0,Medium,Increasing,0.75,178.84,66.4,43.9
+SP0038,Mammal,Forest,Africa,Endangered,,High,Stable,77.43,24.17,62.4,74.9
+SP0039,Amphibian,Forest,Oceania,Endangered,27.0,High,Stable,0.19,16.18,72.4,34.3
+SP0040,Bird,Grassland,Oceania,Least Concern,3488.0,Medium,Decreasing,2.06,17.49,95.2,29.6
+SP0041,Mammal,Forest,South America,Least Concern,55890.0,Low,Increasing,97.45,62.72,59.2,24.6
+SP0042,Bird,Freshwater,North America,Least Concern,20424.0,Medium,Stable,2.72,20.99,68.9,74.3
+SP0043,Mammal,Marine,South America,Near Threatened,3579.0,Low,Decreasing,31.43,125.58,57.3,96.2
+SP0044,Fish,Forest,North America,Least Concern,21643.0,Low,Increasing,3.57,9.98,86.4,59.7
+SP0045,Bird,Forest,South America,Endangered,95.0,Medium,Decreasing,1.27,48.41,57.3,39.2
+SP0046,Amphibian,Grassland,South America,Least Concern,37049.0,Medium,Stable,0.01,2.39,87.9,18.4
+SP0047,Bird,Wetland,South America,Critically Endangered,7.0,Medium,Increasing,1.44,96.77,59.3,11.0
+SP0048,Reptile,Grassland,North America,Near Threatened,557.0,Medium,Stable,4.64,4.47,64.7,19.6
+SP0049,Reptile,Freshwater,North America,Endangered,21.0,High,Decreasing,9.69,5.59,68.4,19.3
+SP0050,Mammal,Marine,South America,Least Concern,12827.0,Low,Decreasing,42.81,74.42,81.9,37.5
+SP0051,Fish,Grassland,Asia,Near Threatened,199.0,Low,Decreasing,0.47,591.18,46.1,64.8
+SP0052,Fish,Forest,Europe,Vulnerable,836.0,Medium,Stable,11.63,9.94,85.4,20.8
+SP0053,Fish,Marine,Europe,Least Concern,2423.0,Low,Stable,0.4,35.05,80.1,52.5
+SP0054,Fish,Marine,Europe,Least Concern,22907.0,Low,Stable,0.89,2.92,74.5,29.6
+SP0055,Reptile,Forest,North America,Critically Endangered,9.0,Medium,Stable,2.34,20.71,54.8,39.0
+SP0056,Fish,Grassland,North America,Vulnerable,386.0,Medium,Decreasing,1.09,56.62,52.6,36.0
+SP0057,Mammal,Forest,Asia,Least Concern,8737.0,Low,Increasing,65.94,247.44,45.8,3.9
+SP0058,Mammal,Wetland,Europe,Least Concern,,Medium,Increasing,70.97,434.14,93.2,7.6
+SP0059,Mammal,Marine,Europe,Near Threatened,1307.0,Medium,Stable,10.15,96.5,81.2,53.7
+SP0060,Bird,Desert,South America,Vulnerable,181.0,Medium,Increasing,3.17,49.35,70.7,75.2
+SP0061,Bird,Desert,North America,Least Concern,5958.0,Medium,Stable,1.22,771.9,69.3,94.1
+SP0062,Bird,Freshwater,Europe,Least Concern,52746.0,Medium,Decreasing,2.27,21.71,76.2,31.4
+SP0063,Fish,Forest,Oceania,Least Concern,18587.0,Low,Stable,2.65,8.83,58.3,4.5
+SP0064,Bird,Forest,Asia,Near Threatened,2413.0,Low,Decreasing,2.61,33.23,71.3,18.0
+SP0065,Bird,Freshwater,Oceania,Vulnerable,136.0,High,Decreasing,1.16,23.61,72.5,19.2
+SP0066,Reptile,Freshwater,Oceania,Least Concern,10814.0,Medium,Stable,8.5,7.7,72.9,24.5
+SP0067,Mammal,Freshwater,Asia,Endangered,18.0,Medium,Stable,122.36,90.03,48.1,19.7
+SP0068,Fish,Marine,Oceania,Near Threatened,1284.0,Low,Stable,2.44,14.82,77.3,21.1
+SP0069,Mammal,Wetland,Europe,Least Concern,,Low,Stable,12.64,4.87,75.0,69.3
+SP0070,Fish,Forest,North America,Least Concern,55839.0,High,Stable,0.55,20.92,89.1,40.1
+SP0071,Fish,Marine,Asia,Least Concern,6760.0,Low,Stable,0.49,30.48,74.1,97.7
+SP0072,Mammal,Freshwater,South America,Critically Endangered,5.0,Medium,Stable,51.48,37.68,59.5,29.5
+SP0073,Mammal,Forest,Oceania,Vulnerable,91.0,Medium,Decreasing,61.1,99.4,69.4,17.4
+SP0074,Fish,Marine,Asia,Near Threatened,998.0,Low,Stable,8.74,21.57,55.7,82.1
+SP0075,Amphibian,Wetland,Africa,Vulnerable,191.0,High,Stable,0.5,0.26,80.9,17.3
+SP0076,Amphibian,Marine,Africa,Near Threatened,1911.0,Low,Decreasing,0.08,9.71,45.0,22.7
+SP0077,Fish,Wetland,North America,Vulnerable,167.0,High,Decreasing,0.29,14.68,71.1,41.3
+SP0078,Mammal,Freshwater,Europe,Least Concern,3164.0,Low,Increasing,20.11,84.12,57.4,67.0
+SP0079,Bird,Wetland,North America,Near Threatened,511.0,Medium,Decreasing,1.95,8.51,60.9,37.6
+SP0080,Mammal,Forest,North America,Least Concern,24629.0,Low,Stable,16.04,42.08,52.0,48.4
+SP0081,Fish,Freshwater,North America,Least Concern,11962.0,Low,Decreasing,1.01,27.6,59.7,8.1
+SP0082,Reptile,Forest,North America,Least Concern,23957.0,Medium,Decreasing,3.56,15.82,70.2,19.4
+SP0083,Bird,Desert,South America,Least Concern,26964.0,High,Decreasing,1.74,88.5,75.7,62.8
+SP0084,Mammal,Grassland,South America,Least Concern,15306.0,Medium,Increasing,29.76,402.25,86.6,25.8
+SP0085,Bird,Wetland,Asia,Least Concern,4409.0,Medium,Stable,2.54,62.27,86.3,12.8
+SP0086,Bird,Grassland,Africa,Critically Endangered,13.0,High,Decreasing,4.43,185.1,84.6,19.8
+SP0087,Amphibian,Grassland,North America,Least Concern,47082.0,Low,Stable,0.52,4.45,62.0,80.8
+SP0088,Reptile,Wetland,Asia,Least Concern,8931.0,High,Stable,2.44,50.91,80.7,33.2
+SP0089,Fish,Freshwater,Africa,Endangered,61.0,High,Stable,1.8,2.0,75.7,7.8
+SP0090,Bird,Desert,Oceania,Endangered,44.0,High,Decreasing,5.21,75.65,67.0,126.4
+SP0091,Mammal,Forest,Europe,Least Concern,45942.0,Medium,Decreasing,178.47,183.74,86.9,38.9
+SP0092,Amphibian,Marine,South America,Near Threatened,1086.0,Medium,Stable,0.15,10.81,66.8,67.5
+SP0093,Fish,Forest,Oceania,Vulnerable,844.0,Medium,Stable,0.56,11.57,53.2,30.6
+SP0094,Reptile,Marine,Africa,Least Concern,9533.0,Low,Stable,6.23,3.13,55.7,14.5
+SP0095,Fish,Forest,Oceania,Critically Endangered,6.0,High,Increasing,0.45,24.8,70.4,51.7
+SP0096,Bird,Wetland,Europe,Endangered,,Medium,Decreasing,0.81,8.67,58.0,18.9
+SP0097,Reptile,Desert,Africa,Least Concern,18182.0,High,Stable,6.26,9.96,85.7,56.7
+SP0098,Bird,Marine,Oceania,Least Concern,74636.0,Medium,Decreasing,0.77,75.38,53.6,57.0
+SP0099,Mammal,Freshwater,South America,Critically Endangered,14.0,Medium,Stable,40.98,155.63,76.4,48.7
+SP0100,Mammal,Forest,South America,Near Threatened,2378.0,Medium,Decreasing,13.33,265.75,60.0,37.5
+SP0101,Mammal,Forest,Asia,Near Threatened,8405.0,Low,Stable,39.65,71.48,64.2,15.6
+SP0102,Reptile,Marine,Oceania,Vulnerable,513.0,High,Decreasing,1.1,8.2,69.2,16.2
+SP0103,Bird,Freshwater,North America,Vulnerable,167.0,High,Stable,0.5,50.57,85.6,12.7
+SP0104,Reptile,Freshwater,Oceania,Critically Endangered,36.0,Low,Increasing,8.68,1.32,48.0,33.8
+SP0105,Fish,Wetland,Africa,Critically Endangered,6.0,High,Stable,0.77,2.94,46.0,12.4
+SP0106,Mammal,Wetland,Africa,Endangered,25.0,High,Decreasing,98.05,51.5,55.9,60.9
+SP0107,Bird,Wetland,Oceania,Vulnerable,139.0,Medium,Decreasing,1.35,87.6,48.3,55.5
+SP0108,Fish,Wetland,Europe,Endangered,19.0,High,Decreasing,0.69,34.29,86.4,49.5
+SP0109,Mammal,Wetland,South America,Vulnerable,403.0,Medium,Decreasing,45.31,36.67,72.6,24.1
+SP0110,Mammal,Wetland,Africa,Near Threatened,1584.0,Low,Stable,52.37,27.43,56.4,46.5
+SP0111,Bird,Desert,South America,Least Concern,584.0,Low,Increasing,4.29,65.24,68.6,3.7
+SP0112,Mammal,Freshwater,Africa,Endangered,35.0,High,Decreasing,19.71,86.22,55.1,26.9
+SP0113,Fish,Wetland,Asia,Endangered,28.0,Medium,Stable,0.6,20.72,67.8,32.5
+SP0114,Fish,Freshwater,North America,Vulnerable,668.0,Medium,Stable,1.58,6.36,65.2,23.9
+SP0115,Reptile,Freshwater,Africa,Endangered,27.0,Low,Stable,1.55,6.35,53.3,16.7
+SP0116,Fish,Grassland,South America,Vulnerable,,Low,Increasing,3.21,4.87,27.8,7.0
+SP0117,Fish,Desert,Asia,Least Concern,46963.0,Low,Increasing,0.69,4.32,55.7,78.3
+SP0118,Mammal,Wetland,Africa,Least Concern,9406.0,Low,Stable,59.77,19.81,54.9,18.9
+SP0119,Fish,Forest,Europe,Least Concern,37596.0,Low,Increasing,1.89,99.17,90.6,34.7
+SP0120,Reptile,Marine,North America,Least Concern,21433.0,Medium,Decreasing,11.9,11.72,73.4,38.7
+SP0121,Fish,Forest,Africa,Least Concern,16484.0,Medium,Stable,0.3,9.67,70.7,13.2
+SP0122,Fish,Desert,Asia,Vulnerable,615.0,Low,Stable,1.41,26.18,57.3,128.7
+SP0123,Bird,Marine,Europe,Least Concern,14026.0,Medium,Stable,5.14,73.14,79.2,85.7
+SP0124,Mammal,Desert,Oceania,Vulnerable,371.0,High,Decreasing,25.27,222.28,80.8,97.0
+SP0125,Mammal,Freshwater,Asia,Least Concern,28030.0,Low,Stable,23.65,329.25,51.7,34.9
+SP0126,Bird,Marine,Asia,Vulnerable,1895.0,High,Stable,1.06,202.22,82.9,25.6
+SP0127,Fish,Freshwater,Europe,Least Concern,16749.0,High,Decreasing,2.74,15.91,66.5,26.4
+SP0128,Fish,Forest,Asia,Least Concern,8880.0,Low,Stable,0.88,3.55,56.4,68.8
+SP0129,Mammal,Forest,Europe,Near Threatened,322.0,Low,Stable,14.76,137.2,58.6,14.5
+SP0130,Reptile,Marine,Africa,Vulnerable,1746.0,High,Decreasing,1.17,5.24,61.2,9.5
+SP0131,Bird,Marine,Europe,Least Concern,10542.0,Medium,Decreasing,2.25,64.78,76.3,20.8
+SP0132,Mammal,Wetland,Europe,Critically Endangered,17.0,Low,Stable,118.75,82.85,52.0,41.9
+SP0133,Mammal,Desert,North America,Least Concern,74259.0,Medium,Increasing,14.56,1775.98,71.9,30.7
+SP0134,Bird,Wetland,Europe,Near Threatened,2452.0,Medium,Stable,1.74,10.68,59.3,10.8
+SP0135,Fish,Desert,Europe,Critically Endangered,9.0,High,Decreasing,1.02,6.07,66.3,45.7
+SP0136,Bird,Wetland,Oceania,Near Threatened,7170.0,Medium,Increasing,1.15,62.21,58.8,11.3
+SP0137,Reptile,Freshwater,Africa,Near Threatened,3025.0,Medium,Stable,5.9,14.62,47.6,49.7
+SP0138,Amphibian,Marine,North America,Near Threatened,3386.0,Low,Stable,0.06,2.15,73.5,63.1
+SP0139,Bird,Forest,Oceania,Near Threatened,507.0,Low,Stable,0.81,62.77,59.5,35.8
+SP0140,Fish,Desert,South America,Vulnerable,885.0,Medium,Decreasing,1.68,10.49,53.8,53.0
+SP0141,Fish,Desert,Africa,Least Concern,18733.0,High,Stable,0.1,6.23,77.4,57.5
+SP0142,Bird,Forest,Africa,Least Concern,3888.0,Low,Increasing,4.35,60.24,47.0,28.0
+SP0143,Bird,Wetland,South America,Vulnerable,462.0,Medium,Decreasing,1.67,8.87,63.3,11.0
+SP0144,Bird,Desert,Europe,Endangered,7.0,High,Decreasing,0.85,16.73,87.2,147.0
+SP0145,Bird,Freshwater,Oceania,Near Threatened,16445.0,Low,Stable,0.62,66.71,63.8,29.1
+SP0146,Mammal,Marine,Asia,Least Concern,4956.0,Medium,Stable,61.23,64.87,67.3,122.6
+SP0147,Reptile,Forest,North America,Vulnerable,,High,Stable,2.9,1.21,72.0,68.9
+SP0148,Reptile,Marine,Asia,Vulnerable,144.0,Medium,Decreasing,15.61,6.24,63.7,44.3
+SP0149,Mammal,Desert,South America,Least Concern,22119.0,Low,Decreasing,32.24,149.78,70.0,178.4
+SP0150,Bird,Desert,Africa,Least Concern,5879.0,Low,Stable,2.22,39.99,53.3,107.2
